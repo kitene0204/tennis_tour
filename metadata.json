@@ -1,0 +1,6 @@
+{
+  "name": "테니스 복식 매니저 (Tennis Doubles Master)",
+  "description": "복식 테니스 토너먼트 및 조별 리그 경기 관리, 실시간 자동 순위 계산, 선수별 통계 및 서버 데이터 자동 동기화",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
